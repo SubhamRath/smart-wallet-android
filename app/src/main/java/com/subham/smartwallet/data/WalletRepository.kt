@@ -30,7 +30,7 @@ class WalletRepository(context: Context) {
                 )
             }
         }.getOrElse { emptyList() }
-            .sortedByDescending { it.id }
+            .asReversed()
     }
 
     fun addTransaction(
